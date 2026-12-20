@@ -1,1 +1,1 @@
-import re;print(sum(map(eval,re.findall(r'took= *(\S+?) *ms',open(0).read()))))
+import re;print(sum(map(float,re.findall(r'took=\s*(\S+?)\s*ms',open(0).read()))))
